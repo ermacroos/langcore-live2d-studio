@@ -1,0 +1,28 @@
+{
+  "source_psd": "@ErmaCroos_ModeloVt_PSD.psd",
+  "source_canvas_px": [
+    5000,
+    10000
+  ],
+  "logical_master_px": [
+    7500,
+    10000
+  ],
+  "studio_master_px": [
+    864,
+    1152
+  ],
+  "padding_source_px": {
+    "left": 1250,
+    "right": 1250,
+    "top": 0,
+    "bottom": 0
+  },
+  "transform_to_studio_master": {
+    "scale": 0.1152,
+    "x": "(x_psd + 1250) * 0.1152",
+    "y": "y_psd * 0.1152"
+  },
+  "native_parts_policy": "Keep original layer PNGs at source resolution with native alpha; apply this transform to bounds and pivots only during pack extraction.",
+  "status": "registered master reference; not a 47-part rig"
+}
