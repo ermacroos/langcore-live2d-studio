@@ -1,14 +1,11 @@
-# Erma Croos — facial asset gaps
+# Erma Croos — facial assets (complete PSD re-inspection)
 
-The 90-layer export does not contain identifiable independent eye, iris, pupil, eyelid, or eyebrow assets.
+Correction: the PSD contains dedicated facial layers beyond index 91. The corrected export includes content layers 2–171 (170 layers).
 
-A face-tracking-ready capsule still needs:
-- Separate left/right eyes.
-- Iris/pupil geometry for gaze.
-- Eyelid geometry for blinking.
-- Independent left/right eyebrows.
-- Verified neutral/open/closed mouth states and optional phoneme shapes.
+Identified facial components:
+- Left eye: `Ojera_I`, `Sombra_Parpado_I`, `Parpado_I`, `Esclera_I`, `Ojo_I`, `Pupila_I`, `Anillos_Ojo_I`, highlights, eye border and lashes.
+- Right eye: corresponding `_D` layers including `Ojera_D`, `Parpado_D`, `Esclera_D`, `Ojo_D`, `Pupila_D`, highlights, eye border and lashes.
+- Eyebrows: `Ceja_D`, `Ceja_I`.
+- Mouth: `Fondo_Boca`, `Lengua`, `Dientes_Sup`, `Linea_Labio_Inf`, `Linea_Labio_Sup`, `Sombra_Labios`.
 
-Existing mouth-related layers include `Fondo_Boca`, `Lengua`, `Dientes_Sup`, a layer named `- copia`, and `Linea_Labio_Inf`. Their completeness is not assumed.
-
-Do not synthesize missing facial parts without approval. Recover them from the complete PSD if available, or obtain authorization to redraw them while preserving Erma's design.
+These assets are present separately in the PSD. Their blend order and suitability for blink/gaze/phoneme deformation still require visual validation.
