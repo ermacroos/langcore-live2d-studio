@@ -1,17 +1,7 @@
-# Erma Croos — visual layer audit
+# Erma Croos — complete PSD visual audit
 
-Source inspected: 5000 × 10000 px PSD, 90 exported RGBA layers.
+Source PSD: 5000 × 10000 px. Re-inspection confirms 172 image records: merged composite, paper/background, and 170 named content layers (indices 2–171).
 
-## Findings
-- Isolated layers cover hat, ribbons, rear hair, jacket, sleeves, arms, hands, torso, trousers, legs, shoes, ears, and facial/mouth elements.
-- No independently named eye, iris, pupil, eyelid, or eyebrow layers are present in the 90-layer export.
-- The head base appears without visible eyes in the layer contact sheet.
-- Mouth elements exist as separate layers, but their composite order and suitability for animation still require validation.
+The first export included only indices 2–91 (90 layers), omitting 80 additional layers. The corrected local export includes all 170 content layers. Added layers include both eye assemblies, eyelids, sclera, pupils, highlights, eyelashes, eyebrows, front hat components, and hair-root details.
 
-## Rigging blockers
-- Arm/forearm/hand separation exists, but shoulder and elbow overlap extensions have not been validated.
-- Leg and trouser pieces need hip/knee overlap review.
-- Hair, hat, jacket, and lapels require z-order validation.
-- Shadows should remain independent from base geometry.
-
-The 47-part map is a functional grouping, not a claim that 47 deformation-ready meshes exist. No numeric pivots or FFD meshes are approved yet.
+Correction to the previous audit: the PSD does contain the facial eye and eyebrow assets. The 47-part map remains a functional grouping, not a claim that deformation meshes, pivots, or overlap extensions are complete.
